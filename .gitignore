@@ -1,0 +1,23 @@
+# Xcode 临时文件
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+
+# Xcode Workspace 文件（用户数据）
+*.xcworkspace
+*.xcuserdatad
+
+# Swift Package Manager
+Packages/
+.build/
+
+# CocoaPods
+Pods/
+
+# 临时文件
+*.swp
+*.lock
+.DS_Store
